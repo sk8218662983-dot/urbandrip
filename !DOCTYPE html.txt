@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanDrip</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: white;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: black;
+      position: sticky;
+      top: 0;
+    }
+
+    nav h1 {
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+    }
+
+    /* Hero */
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b') no-repeat center/cover;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+    }
+
+    .hero p {
+      margin: 10px 0;
+    }
+
+    .hero button {
+      padding: 10px 20px;
+      background: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Products */
+    .products {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .product-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      width: 250px;
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: black;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h1>UrbanDrip</h1>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Products</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <div>
+    <h1>UrbanDrip</h1>
+    <p>Own the Street Style</p>
+    <button>Shop Now</button>
+  </div>
+</div>
+
+<!-- Products -->
+<section class="products">
+  <h2>Featured Products</h2>
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+      <h3>Oversized Hoodie</h3>
+      <p>₹1999</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975922203-b8b6a1d76d5c">
+      <h3>Street T-Shirt</h3>
+      <p>₹999</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975922284-5c7b5c3c47a1">
+      <h3>Sneakers</h3>
+      <p>₹2999</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- About -->
+<section>
+  <h2>About UrbanDrip</h2>
+  <p>UrbanDrip is a streetwear brand built for bold individuals who want to stand out and own their style.</p>
+</section>
+
+<!-- Contact -->
+<section>
+  <h2>Contact</h2>
+  <p>Email: urbandrip@gmail.com</p>
+  <p>Instagram: @urbandrip</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 UrbanDrip. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
